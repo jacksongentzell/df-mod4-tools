@@ -1,0 +1,3 @@
+Digital evidence must be handled carefully.
+Encryption helps protect sensitive data.
+CyberChef is useful for forensic workflows.
